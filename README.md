@@ -10,7 +10,7 @@ AI Engineer and Blockchain Engineer building practical, production-focused syste
 ## Featured repositories
 - [`Solana-agent`](https://github.com/yinkscss/Solana-agent) — Non-custodial AI agent wallet platform for Solana
 - [`inmates-career-advocate`](https://github.com/yinkscss/inmates-career-advocate) — Product-focused TypeScript project
-- [`infosec-free-code-camp-app`](https://github.com/olayinkashittu/infosec-free-code-camp-app) — InfoSec learning project
+- [`baaba`](https://github.com/yinkscss/baaba) — TypeScript product project with real-world application focus
 
 ## Current focus
 - Building AI x Blockchain applications with real-world utility
